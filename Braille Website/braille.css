@@ -1,0 +1,59 @@
+/* Add your CSS styles for the interface, including the navigation bar here */
+.navbar {
+    background-color: #333;
+    overflow: hidden;
+  }
+  
+  .navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar li {
+    float: left;
+    margin: 10px;
+  }
+  
+  .navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 16px;
+    display: block;
+  }
+  
+  .braille-input {
+    margin: 20px;
+  }
+  
+  .braille-input label {
+    font-weight: bold;
+  }
+  
+  .braille-input input {
+    width: 300px;
+    padding: 10px;
+    margin-right: 10px;
+  }
+  
+  .braille-input button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .output {
+    margin: 20px;
+  }
+  
+  .output p {
+    font-weight: bold;
+  }
+  
+  .output #interpreted-text {
+    border: 1px solid #ccc;
+    padding: 10px;
+  }
+  

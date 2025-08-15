@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BRAILLE TRANSLATOR</title> <!-- Add a title to the page -->
+    <link rel="stylesheet" type="text/css" href="braille.css">
+  </head>
+  <body>
+    <div class="navbar">
+      <ul>
+        <li>
+          <!-- Add an icon and search bar in the navigation bar -->
+          <a href="#"><i class="fas fa-search"></i></a> <!-- You can use an appropriate icon library like Font Awesome for the search icon -->
+        </li>
+        <li><a href="#">BRAILLE TRANSLATOR</a></li> <!-- Add BRAILLE TRANSLATOR as a heading -->
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      
+    </div>
+<h2> Connect to the Braille Machine !!!!!</h2>
+
+<picture>
+    <source media="(min-width: 300px)" srcset="braille.jpg">
+    <source media="(min-width: 200px)" srcset="braille.jpg">
+    <img src="braille.jpg" style="width:400px;">
+  </picture>
+  <p>Braille Machine</p>
+  <div class="braille-input">
+    <label for="braille">Enter Braille:</label>
+    <input type="text" id="braille" placeholder="Enter Braille here">
+    <button onclick="interpretBraille()">Interpret</button>
+  </div>
+
+  <div class="output">
+    <p>Interpreted Text:</p>
+    <p id="interpreted-text"></p>
+  </div>
+
+  <picture>
+    <source media="(min-width: 650px)" srcset="braille.PNG">
+    <source media="(min-width: 465px)" srcset="braille.PNG">
+    <img src="braille.png" style="width:auto;">
+  </picture>
+  <p>This is an example of the brailler alphabet letters and what it means when the blind presses the symbols</p>
+    
+
+  <script>
+    function interpretBraille() {
+  const brailleInput = document.getElementById("braille").value;
+  const interpretedText = brailleToText(brailleInput);
+  document.getElementById("interpreted-text").innerText = interpretedText;
+}
+
+function brailleToText(braille) {
+  // Implement your Braille to text interpretation logic here
+  // This is a simplified example and should be extended for a full Braille interpreter
+  const brailleMap = {
+    "⠂": "A",
+    "⠡": "B",
+    "⠃": "C",
+    "⠣": "D",
+    "⠅": "E",
+    "⠥": "F",
+    "⠆": "G",
+    "⠦": "H",
+    "⠧": "I",
+    "⠑": "J",
+    "⠯": "K",
+    "⠗": "L",
+    "⠛": "M",
+    "⠻": "N",
+    "⠚": "O",
+    "⠽": "P",
+    "⠎": "Q",
+    "⠭": "R",
+    "⠏": "S",
+    "⠽": "T",
+    "⠓": "U",
+    "⠩": "V",
+    "⠱": "W",
+    "⠓": "X",
+    "⠚": "Y",
+    "⠷": "Z",
+
+  };
+
+  let text = "";
+  for (let i = 0; i < braille.length; i++) {
+    if (brailleMap[braille[i]]) {
+      text += brailleMap[braille[i]];
+    }
+  }
+
+  return text;
+}
+
+  </script>
+</body>
+</html>
